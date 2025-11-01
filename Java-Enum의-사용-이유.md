@@ -12,3 +12,5 @@
 - ### `필드` 뿐만 아닌 `메서드`를 보유 가능 
   - constants 처럼 `값`만을 저장하는 것이 아닌, 
   - 각 Enum 값에 대한 `행위`를 저장해 활용 가능. 
+
+참고 아티클 : [☕ 자바 Enum 열거형 타입 문법 & 응용 💯 정리](https://inpa.tistory.com/entry/JAVA-%E2%98%95-%EC%97%B4%EA%B1%B0%ED%98%95Enum-%ED%83%80%EC%9E%85-%EB%AC%B8%EB%B2%95-%ED%99%9C%EC%9A%A9-%EC%A0%95%EB%A6%AC)
